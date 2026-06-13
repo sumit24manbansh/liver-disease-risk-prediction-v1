@@ -1,0 +1,10 @@
+Feature,Count,Mean,Median,Standard_Deviation,Minimum,Maximum,25th_Percentile,75th_Percentile
+Age,583,44.7461,45.0,16.1898,4.0,90.0,33.0,58.0
+Total_Bilirubin,583,3.2988,1.0,6.2095,0.4,75.0,0.8,2.6
+Direct_Bilirubin,583,1.4861,0.3,2.8085,0.1,19.7,0.2,1.3
+Alkaline_Phosphotase,583,290.5763,208.0,242.938,63.0,2110.0,175.5,298.0
+Alamine_Aminotransferase,583,80.7136,35.0,182.6204,10.0,2000.0,23.0,60.5
+Aspartate_Aminotransferase,583,109.9108,42.0,288.9185,10.0,4929.0,25.0,87.0
+Total_Proteins,583,6.4832,6.6,1.0855,2.7,9.6,5.8,7.2
+Albumin,583,3.1419,3.1,0.7955,0.9,5.5,2.6,3.8
+Albumin_and_Globulin_Ratio,579,0.9471,0.93,0.3196,0.3,2.8,0.7,1.1

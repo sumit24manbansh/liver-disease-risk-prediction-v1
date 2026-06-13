@@ -1,0 +1,12 @@
+Metric,Value
+Number of rows,583
+Number of columns,11
+Number of numerical columns,10
+Number of categorical columns,1
+Target column details,Selector converted to Target where 1 = liver disease and 0 = no disease
+Number of missing values,4
+Number of duplicate rows,13
+Liver disease records,416
+No disease records,167
+Male records,441
+Female records,142

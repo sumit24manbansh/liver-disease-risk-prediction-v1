@@ -1,0 +1,11 @@
+Feature,Correlation_With_Target,Absolute_Correlation,Direction
+Direct_Bilirubin,0.246,0.246,Positive
+Total_Bilirubin,0.2202,0.2202,Positive
+Alkaline_Phosphotase,0.1849,0.1849,Positive
+Alamine_Aminotransferase,0.1634,0.1634,Positive
+Albumin_and_Globulin_Ratio,-0.1631,0.1631,Negative
+Albumin,-0.1614,0.1614,Negative
+Aspartate_Aminotransferase,0.1519,0.1519,Positive
+Age,0.1374,0.1374,Positive
+Gender_Male,0.0824,0.0824,Positive
+Total_Proteins,-0.035,0.035,Negative

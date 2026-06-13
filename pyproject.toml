@@ -1,0 +1,23 @@
+[project]
+name = "liver-disease-risk-prediction"
+version = "0.1.0"
+description = "BCA Data Analytics pipeline for liver disease risk prediction using Indian patient data."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.7",
+    "numpy>=1.24",
+    "pandas>=2.0",
+    "scikit-learn>=1.2",
+    "seaborn>=0.12",
+]
+
+[project.scripts]
+liver-disease-pipeline = "liver_disease_project.pipeline:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]

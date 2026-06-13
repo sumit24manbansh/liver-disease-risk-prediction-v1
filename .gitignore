@@ -1,0 +1,23 @@
+.venv/
+.uv-cache/
+.uv-python/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Python packaging/build artifacts
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# Jupyter local checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/

@@ -1,0 +1,26 @@
+{
+  "selected_model": "Logistic Regression",
+  "selection_rule": "Highest cross-validation mean F1-score, with mean ROC-AUC as tie-breaker",
+  "cross_validation_metrics": {
+    "Model": "Logistic Regression",
+    "Mean_Accuracy": 0.7153,
+    "Std_Accuracy": 0.0321,
+    "Mean_Precision": 0.7482,
+    "Std_Precision": 0.0138,
+    "Mean_Recall": 0.9062,
+    "Std_Recall": 0.0578,
+    "Mean_F1_Score": 0.8188,
+    "Std_F1_Score": 0.0259,
+    "Mean_ROC_AUC": 0.7541,
+    "Std_ROC_AUC": 0.0453
+  },
+  "test_metrics": {
+    "Model": "Logistic Regression",
+    "Accuracy": 0.735,
+    "Precision": 0.7407,
+    "Recall": 0.9639,
+    "F1_Score": 0.8377,
+    "ROC_AUC": 0.832
+  },
+  "random_state": 42
+}

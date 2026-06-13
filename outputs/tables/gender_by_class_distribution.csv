@@ -1,0 +1,5 @@
+Gender,Target_Label,Count,Percentage_Within_Gender
+Female,Liver Disease,92,64.7887
+Female,No Disease,50,35.2113
+Male,Liver Disease,324,73.4694
+Male,No Disease,117,26.5306
